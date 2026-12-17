@@ -26,7 +26,7 @@ php artisan vendor:publish --provider="Bushuev\Mattermost\Providers\ServiceProvi
 
 Configure your Mattermost webhook URL and token in `.env`:
 ```env
-MATTERMOST_URL=https://chat.service.it-pvk.ru/hooks/<YOUR_SECRET_KEY>
+MATTERMOST_URL=https://<MATTERMOST_DOMAIN>/hooks/<YOUR_SECRET_KEY>
 MATTERMOST_TOKEN=<YOUR_SECRET_KEY>
 ```
 
